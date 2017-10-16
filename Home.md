@@ -1,0 +1,20 @@
+Welcome to the AppleTrace wiki!
+
+# FAQ
+
+1. 没有生成appletracedata文件夹？
+
+（1）拖入appletrace.xcodeproj后，按照下图检查
+
+![image](http://everettjf.com/media/15060104195090.jpg)
+
+（2）仅支持arm64真机。
+
+（3）需要关闭bitcode（包括主工程）
+
+2. 编译错误？
+
+仅支持arm64真机
+
+
+
