@@ -16,5 +16,7 @@ Welcome to the AppleTrace wiki!
 
 仅支持arm64真机
 
+3. trace.json 的格式
 
+https://docs.google.com/document/d/1CvAClvFfyA5R-PhYUmn5OOQtYMH4h6I0nSsKchNAySU/preview
 
