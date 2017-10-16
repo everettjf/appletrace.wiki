@@ -1,6 +1,5 @@
 Welcome to the AppleTrace wiki!
 
-# FAQ
 
 1. 没有生成appletracedata文件夹？
 
