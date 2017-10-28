@@ -20,3 +20,6 @@ Welcome to the AppleTrace wiki!
 
 https://docs.google.com/document/d/1CvAClvFfyA5R-PhYUmn5OOQtYMH4h6I0nSsKchNAySU/preview
 
+4. hook objc_msgSend 仅支持调试器下
+
+由于HookZz框架原因。HookZz未来版本会修改掉。
