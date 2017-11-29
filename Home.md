@@ -23,3 +23,7 @@ https://docs.google.com/document/d/1CvAClvFfyA5R-PhYUmn5OOQtYMH4h6I0nSsKchNAySU/
 4. hook objc_msgSend 仅支持调试器下
 
 由于HookZz框架原因。HookZz未来版本会修改掉。
+
+5. 启动闪退
+
+去掉 Main Thread Checker。
