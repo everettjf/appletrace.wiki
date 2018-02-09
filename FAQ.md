@@ -24,6 +24,6 @@ https://docs.google.com/document/d/1CvAClvFfyA5R-PhYUmn5OOQtYMH4h6I0nSsKchNAySU/
 
 (2) [fishhook_only](https://github.com/everettjf/AppleTrace/tree/fishhook_only)分支可脱离调试器工作，甚至上线AppStore。但我仍然在断断续续的测试中，目前暂未发现问题。
 
-# 5. 启动闪退
+# 5. 调试器下启动闪退
 
 去掉 Main Thread Checker。
