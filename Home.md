@@ -20,9 +20,9 @@ https://docs.google.com/document/d/1CvAClvFfyA5R-PhYUmn5OOQtYMH4h6I0nSsKchNAySU/
 
 # 4. hook objc_msgSend 是否依赖调试器？ 
 
-(1) `master`分支仅支持调试器下工作。
+(1) `stable`分支仅支持调试器下工作。
 
-(2) [fishhook_only](https://github.com/everettjf/AppleTrace/tree/fishhook_only)分支可脱离调试器工作，甚至上线AppStore。但我仍然在断断续续的测试中，目前暂未发现问题。
+(2) `master`和[fishhook_only](https://github.com/everettjf/AppleTrace/tree/fishhook_only)分支可脱离调试器工作，甚至上线AppStore。但我仍然在断断续续的测试中，目前暂未发现问题。
 
 # 5. 调试器下启动闪退
 
