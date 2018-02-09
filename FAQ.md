@@ -1,8 +1,6 @@
 Welcome to the AppleTrace wiki!
 
-# FAQ
-
-1. 没有生成appletracedata文件夹？
+# 1. 没有生成appletracedata文件夹？
 
 （1）拖入appletrace.xcodeproj后，按照下图检查
 
@@ -12,19 +10,20 @@ Welcome to the AppleTrace wiki!
 
 （3）需要关闭bitcode（包括主工程）
 
-2. 编译错误？
+# 2. 编译错误？
 
 仅支持arm64真机
 
-3. trace.json 的格式
+# 3. trace.json 的格式
 
 https://docs.google.com/document/d/1CvAClvFfyA5R-PhYUmn5OOQtYMH4h6I0nSsKchNAySU/preview
 
-4. hook objc_msgSend 是否依赖调试器？ 
+# 4. hook objc_msgSend 是否依赖调试器？ 
 
 (1) `master`分支仅支持调试器下工作。
+
 (2) [fishhook_only](https://github.com/everettjf/AppleTrace/tree/fishhook_only)分支可脱离调试器工作，甚至上线AppStore。但我仍然在断断续续的测试中，目前暂未发现问题。
 
-5. 启动闪退
+# 5. 启动闪退
 
 去掉 Main Thread Checker。
