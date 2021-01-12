@@ -4,7 +4,7 @@ Welcome to the AppleTrace wiki!
 
 （1）拖入appletrace.xcodeproj后，按照下图检查
 
-![image](http://everettjf.com/media/15060104195090.jpg)
+![image](https://everettjf.github.io/media/15060104195090.jpg)
 
 （2）仅支持arm64真机。
 
